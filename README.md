@@ -397,6 +397,22 @@ Frames from S-1 hash on **destination MAC**. Only two destination MACs exist in 
 
 ---
 
+## 📸 Screenshots
+
+**S1 etherchannel load balance**
+
+![S1 etherchannel load balance](01-s1-etherchannel-load-balance.png)
+
+**S1 etherchannel load balance**
+
+![S1 etherchannel load balance](02-s1-etherchannel-load-balance.png)
+
+**S2 etherchannel load balance**
+
+![S2 etherchannel load balance](03-s2-etherchannel-load-balance.png)
+
+---
+
 ## 👤 Author
 
 <div align="center">
